@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Andes e Brasa</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+
+<header id="header">
+    <div class="logo">
+        <img src="img/log.png" alt="Andes e Brasa">
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="nav">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#produtos">Produtos</a></li>
+            <li><a href="historia.html">Nossa História</a></li>
+            <li><a href="#receitas">Receitas</a></li>
+            <li><a class="active" href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero contato-hero">
+    <div class="hero-text fade-in">
+        <h1>Fale com a gente</h1>
+        <p>Estamos prontos para atender seu pedido, sugestão ou dúvida.</p>
+        <a href="#form-contato" class="btn-link">Enviar mensagem</a>
+    </div>
+</section>
+
+<main class="contato-main">
+    <section class="contato-conteudo fade-in" id="contato">
+        <div class="contato-card">
+            <span>Contato direto</span>
+            <h2>Precisa falar com a Andes e Brasa?</h2>
+            <p>Envie sua mensagem pelo formulário ou use um dos canais abaixo. Responderemos o mais rápido possível.</p>
+
+            <div class="info-list">
+                <div>
+                    <strong>Telefone</strong>
+                    <p>(11) 4002-8922</p>
+                </div>
+                <div>
+                    <strong>E-mail</strong>
+                    <p>contato@andesebrasa.com.br</p>
+                </div>
+                <div>
+                    <strong>Endereço</strong>
+                    <p>Rua dos Andes, 123, São Paulo - SP</p>
+                </div>
+            </div>
+        </div>
+
+        <form action="#" class="contato-form" id="form-contato">
+            <h2>Envie sua mensagem</h2>
+            <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Motivo do contato" required>
+            </div>
+            <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua dúvida ou pedido aqui" required></textarea>
+            </div>
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </section>
+
+    <section class="contato-extra fade-in" id="receitas">
+        <div class="extra-card">
+            <h3>Horário de atendimento</h3>
+            <p>Segunda a sexta, das 09h às 18h.</p>
+        </div>
+        <div class="extra-card">
+            <h3>Atendimento personalizado</h3>
+            <p>Nossa equipe está pronta para apoiar lojistas, distribuidores e clientes finais.</p>
+        </div>
+        <div class="extra-card">
+            <h3>Encomendas e parcerias</h3>
+            <p>Solicite orçamento para eventos, revenda ou novo ponto de venda.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>2026 Andes e Brasa - VAI BRASIL</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
